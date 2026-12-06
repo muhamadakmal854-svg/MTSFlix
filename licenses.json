@@ -1,7 +1,7 @@
 {
   "version": 1,
   "description": "MTSFlix Device License Registry",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-06",
   "licenses": [
     {
       "id": "LIC-20260816-CF758B3B",
@@ -492,6 +492,20 @@
       "deviceInfo": "Vivo V27",
       "note": "VIP",
       "lastModified": "2026-12-03T13:05:08.357Z"
+    },
+    {
+      "id": "LIC-20261206-PQ2O2EJB",
+      "deviceCode": "MTSF-2F0A-D012-959B",
+      "username": "TV KG",
+      "email": "tv@gmail.comcom",
+      "expiredAt": "2999-12-30",
+      "active": true,
+      "banned": false,
+      "bannedReason": "",
+      "addedAt": "2026-12-06",
+      "deviceInfo": "Android TV",
+      "note": "VIP SELAMANYA",
+      "lastModified": "2026-12-06T03:15:51.070Z"
     }
   ]
 }
